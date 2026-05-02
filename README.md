@@ -1,0 +1,1 @@
+Single-router network built using Cisco Packet Tracer. Configured IP addressing and basic routing to enable communication between networks. Connectivity verified using ping. Demonstrates routing fundamentals and packet flow in a simple topology.
